@@ -1,0 +1,181 @@
+:root{--brown:#7a1f3d;--dark:#1e1410;--gray:#666;--cream:#f8eef1;--shadow:0 .5rem 1.5rem rgba(0,0,0,.1)}
+*{font-family:Tahoma,Arial,sans-serif;margin:0;padding:0;box-sizing:border-box;text-decoration:none;transition:all .2s linear}
+html{font-size:62.5%;scroll-behavior:smooth;scroll-padding-top:7rem;overflow-x:hidden}
+body{background:#fff}
+header{position:fixed;inset:0 0 auto 0;background:#fff;padding:1rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1rem;z-index:1000;box-shadow:var(--shadow);flex-wrap:wrap}
+.logo{font-size:2.4rem;font-weight:bold;color:var(--dark)}
+.navbar a{font-size:1.6rem;padding:.5rem 1.2rem;border-radius:.5rem;color:var(--gray)}
+.navbar a.active,.navbar a:hover{background:var(--brown);color:#fff}
+.cart-link{font-size:1.8rem;background:var(--cream);padding:.8rem 1.4rem;border-radius:3rem;color:var(--dark)}
+section{padding:2rem 7%}
+section:nth-child(even){background:var(--cream)}
+.btn{display:inline-block;margin-top:1rem;font-size:1.6rem;color:#fff;background:var(--dark);border:0;border-radius:.5rem;padding:.8rem 2.5rem;cursor:pointer}
+.btn:hover{background:var(--brown)}
+.btn.ghost{background:none;color:var(--brown);border:.1rem solid var(--brown)}
+.sub-heading{text-align:center;color:var(--brown);font-size:2rem;padding-top:1rem}
+.heading{text-align:center;color:var(--dark);font-size:3rem;padding-bottom:2rem}
+/* sliders */
+.slider{position:relative}
+.slide{display:none}.slide.active{display:flex;animation:fade .6s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.dots{display:flex;justify-content:center;gap:.8rem;margin-top:1rem}
+.dots button{width:1.2rem;height:1.2rem;border-radius:50%;border:0;background:#ccc;cursor:pointer}
+.dots button.on{background:var(--brown)}
+.hero-slider .slide{align-items:center;flex-wrap:wrap;gap:2rem;padding-top:9rem}
+.hero-slider .content,.hero-slider .image{flex:1 1 30rem}
+.hero-slider .image{font-size:18rem;text-align:center}
+.hero-slider span{color:var(--brown);font-size:2.2rem}
+.hero-slider h3{font-size:4rem;color:var(--dark)}
+.hero-slider p{font-size:2rem;color:var(--gray);line-height:1.6;padding:.5rem 0}
+/* products */
+.full{display:flex;gap:1.7rem;flex-wrap:wrap;align-items:flex-start}
+#products{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:1.7rem;flex:1 1 55rem}
+.product .box{background:#fff;padding:2rem;border-radius:.5rem;box-shadow:var(--shadow);text-align:center;border:.1rem solid rgba(0,0,0,.15)}
+.box .pic{font-size:7rem}
+.box h3{font-size:2.2rem;color:var(--dark)}
+.box .stars{color:#e0a800;font-size:1.6rem;padding:.5rem 0}
+.box .price{color:var(--brown);font-weight:bold;font-size:2.4rem}
+.card{flex:1 1 28rem;background:#fff;padding:2rem;border:.2rem solid var(--brown);border-radius:.5rem;position:sticky;top:8rem}
+.card h3{color:var(--brown);font-size:2.8rem;text-align:center}
+.card hr{margin:1rem 0;border-top:.1rem solid #ddd}
+.card div{display:flex;justify-content:space-between}
+.card p,.card li{font-size:1.7rem;padding:.4rem 0;color:var(--dark)}
+.card li{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.card li button{border:0;background:var(--cream);width:2.6rem;height:2.6rem;border-radius:50%;cursor:pointer;font-size:1.6rem}
+.card .total p{font-weight:bold;font-size:2rem;color:var(--brown)}
+.card .btn{width:100%;text-align:center}
+#msg{color:green;text-align:center;min-height:2.4rem}
+/* upcoming */
+.upcoming .box-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(26rem,1fr));gap:2rem}
+.upcoming .box{background:#fff;padding:2rem;border-radius:.5rem;box-shadow:var(--shadow);text-align:center}
+.upcoming .box p{font-size:1.5rem;color:var(--gray);padding:.5rem 0}
+.upcoming .box span{color:var(--brown);font-weight:bold;font-size:2.2rem;display:block}
+/* about */
+.row{display:flex;flex-wrap:wrap;gap:2rem;align-items:center}
+.row .image{flex:1 1 25rem;font-size:15rem;text-align:center}
+.row .content{flex:1 1 35rem}
+.row h3{font-size:3.4rem;color:var(--dark)}
+.row p{font-size:1.6rem;line-height:2;color:var(--gray);padding:.5rem 0}
+.icons-container{display:flex;gap:1rem;flex-wrap:wrap}
+.icons{flex:1 1 14rem;background:var(--cream);border-radius:.5rem;padding:1.2rem;display:flex;gap:1rem;align-items:center;justify-content:center;font-size:2.4rem}
+.icons span{font-size:1.5rem}
+/* review */
+.review .slide{flex-direction:column;background:#fff;padding:2.5rem;border-radius:.5rem;box-shadow:var(--shadow);max-width:60rem;margin:auto}
+.user{display:flex;justify-content:space-between;font-size:1.8rem;padding-bottom:1rem}
+.user span{color:#e0a800}
+.review p{font-size:1.6rem;color:var(--gray);line-height:1.8}
+/* footer */
+.footer .box-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr));gap:1.5rem}
+.footer h3{font-size:2.2rem;padding:.5rem 0}
+.footer a{display:block;font-size:1.5rem;color:var(--gray);padding:.4rem 0}
+.footer a:hover{color:var(--brown);text-decoration:underline}
+.credit{text-align:center;border-top:.1rem solid rgba(0,0,0,.1);margin-top:1.5rem;padding-top:1.5rem;font-size:1.8rem}
+.credit span{color:var(--brown)}
+@media(max-width:600px){.hero-slider h3{font-size:3rem}.hero-slider .image{font-size:10rem}.card{position:static}}
+
+.logo-img{width:4.5rem;vertical-align:middle}
+.product .box>img{width:100%;height:18rem;object-fit:contain}
+.upcoming .box>img{width:100%;height:22rem;object-fit:contain}
+.hero-slider .image img,.row .image img{width:100%;max-width:45rem}
+.user{align-items:center;gap:1.2rem}
+.user img{width:6rem;height:6rem;border-radius:50%;object-fit:cover}
+.user b{flex:1}
+
+/* ==========================================================
+   RESPONSIVE: إضافات التجاوب مع أحجام الشاشات المختلفة
+   ========================================================== */
+
+/* عام: منع خروج الصور والعناصر عن حدود الشاشة */
+img,video,svg{max-width:100%;height:auto}
+.product .box>img,.upcoming .box>img{height:18rem}
+body{overflow-x:hidden}
+
+/* ---------- شاشات كبيرة جدا (أكبر من 1400px) ---------- */
+@media(min-width:1400px){
+  section{padding:3rem 10%}
+}
+
+/* ---------- لابتوب صغير / تابلت أفقي (حتى 1199px) ---------- */
+@media(max-width:1199px){
+  html{font-size:58%}
+  section{padding:2rem 5%}
+  .hero-slider h3{font-size:3.6rem}
+}
+
+/* ---------- تابلت (حتى 991px) ---------- */
+@media(max-width:991px){
+  html{font-size:55%;scroll-padding-top:12rem}
+  header{padding:1rem 4%;justify-content:center;text-align:center}
+  .navbar{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;order:3;width:100%}
+  .hero-slider .slide{padding-top:13rem;text-align:center;justify-content:center}
+  .hero-slider .content,.hero-slider .image{flex:1 1 100%}
+  .hero-slider .image{font-size:14rem}
+  .full{flex-direction:column}
+  #products{flex:1 1 100%;width:100%}
+  .card{flex:1 1 100%;width:100%;position:static}
+  .row{flex-direction:column;text-align:center}
+  .row .image,.row .content{flex:1 1 100%;width:100%}
+  .icons-container{justify-content:center}
+  .review .slide{max-width:100%}
+}
+
+/* ---------- موبايل كبير / تابلت عمودي (حتى 768px) ---------- */
+@media(max-width:768px){
+  html{font-size:52%}
+  section{padding:2rem 4%}
+  .heading{font-size:2.6rem}
+  .sub-heading{font-size:1.8rem}
+  .hero-slider h3{font-size:3.2rem}
+  .hero-slider p{font-size:1.8rem}
+  .hero-slider .image{font-size:12rem}
+  #products{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+  .upcoming .box-container{grid-template-columns:repeat(auto-fit,minmax(20rem,1fr))}
+  .footer .box-container{grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+  .row h3{font-size:2.8rem}
+}
+
+/* ---------- موبايل (حتى 575px) ---------- */
+@media(max-width:575px){
+  html{font-size:50%;scroll-padding-top:13rem}
+  header{padding:.8rem 3%;gap:.6rem}
+  .logo{font-size:2.2rem}
+  .navbar{overflow-x:auto;flex-wrap:nowrap;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+  .navbar a{flex:0 0 auto;font-size:1.5rem;padding:.5rem 1rem;white-space:nowrap}
+  .cart-link{font-size:1.6rem;padding:.6rem 1.2rem}
+  section{padding:1.5rem 4%}
+  .hero-slider .slide{padding-top:14rem}
+  .hero-slider h3{font-size:2.8rem}
+  .hero-slider p{font-size:1.7rem}
+  .hero-slider .image{font-size:9rem}
+  .btn{font-size:1.5rem;padding:.8rem 2rem}
+  #products{grid-template-columns:1fr 1fr;gap:1rem}
+  .product .box{padding:1.2rem}
+  .product .box>img{height:12rem}
+  .box h3{font-size:1.9rem}
+  .box .price{font-size:2rem}
+  .box .pic{font-size:5rem}
+  .upcoming .box-container{grid-template-columns:1fr}
+  .upcoming .box>img{height:18rem}
+  .footer .box-container{grid-template-columns:1fr 1fr}
+  .icons{flex:1 1 100%}
+  .row .image{font-size:10rem}
+  .row p{line-height:1.8}
+  .review .slide{padding:1.8rem}
+  .user img{width:5rem;height:5rem}
+  .credit{font-size:1.5rem}
+}
+
+/* ---------- موبايل صغير جدا (حتى 400px) ---------- */
+@media(max-width:400px){
+  html{font-size:46%}
+  #products{grid-template-columns:1fr}
+  .product .box>img{height:16rem}
+  .footer .box-container{grid-template-columns:1fr}
+  .hero-slider h3{font-size:2.6rem}
+}
+
+/* ---------- الوضع الأفقي للموبايل (ارتفاع صغير) ---------- */
+@media(max-height:500px) and (orientation:landscape){
+  header{position:static}
+  .hero-slider .slide{padding-top:2rem}
+}

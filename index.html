@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عطور الأصالة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="logo"><img src="images/logo.png" alt="الشعار" class="logo-img"> عطور الأصالة</p>
+  <nav class="navbar">
+    <a class="active" href="#home">الرئيسية</a>
+    <a href="#product">المنتجات</a>
+    <a href="#upcoming">قريبًا</a>
+    <a href="#about">من نحن</a>
+    <a href="#review">الآراء</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+  <a href="#cart" class="cart-link">🛒 <span id="cart-count">0</span></a>
+</header>
+
+<section id="home" class="home">
+  <div class="slider hero-slider">
+    <div class="slide active"><div class="content"><span>عطور شرقية وعالمية فاخرة</span><h3>عود ملكي بالعنبر</h3><p>مزيج غني من العود الكمبودي والعنبر يدوم أكثر من 12 ساعة.</p><a href="#product" class="btn">اطلب الآن</a></div><div class="image"><img src="images/homea.png" alt=""></div></div>
+    <div class="slide"><div class="content"><span>الأكثر مبيعًا هذا الشهر</span><h3>مسك أبيض نقي</h3><p>رائحة ناعمة ونظيفة تناسب الاستخدام اليومي والمناسبات.</p><a href="#product" class="btn">اطلب الآن</a></div><div class="image"><img src="images/homeb.png" alt=""></div></div>
+    <div class="slide"><div class="content"><span>منعشة وخفيفة</span><h3>ياسمين الليل</h3><p>أزهار الياسمين مع لمسة من الفانيليا والخشب الأبيض.</p><a href="#product" class="btn">اطلب الآن</a></div><div class="image"><img src="images/homec.png" alt=""></div></div>
+    <div class="dots"></div>
+  </div>
+</section>
+
+<section id="product" class="product">
+  <h3 class="sub-heading">المنتجات المتوفرة</h3>
+  <h1 class="heading">أفضل العطور</h1>
+  <div class="full">
+    <div class="box-container" id="products"></div>
+    <div id="cart" class="card">
+      <h3>سلة الطلبات 🛍️</h3><hr>
+      <ul id="cart-items"><li class="empty">السلة فارغة</li></ul><hr>
+      <div><p>المجموع:</p><p id="subtotal">0.00</p></div>
+      <div><p>التوصيل:</p><p id="delivery">0.00</p></div>
+      <div><p>الضريبة (15%):</p><p id="vat">0.00</p></div>
+      <div class="total"><p>الإجمالي:</p><p id="grand">0.00</p></div>
+      <button class="btn" id="checkout">إتمام الشراء</button>
+      <button class="btn ghost" id="clear">تفريغ السلة</button>
+      <p id="msg" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section id="upcoming" class="upcoming">
+  <h3 class="sub-heading">منتجات قادمة</h3>
+  <h1 class="heading">نكهات جديدة</h1>
+  <div class="box-container">
+    <div class="box"><img src="images/upa.png" alt=""><h3>عود البخور الأسود</h3><p>عود معتّق مع الجلد والتبغ الفاخر.</p><span>$94.50</span><button class="btn notify">نبّهني</button></div>
+    <div class="box"><img src="images/upb.png" alt=""><h3>ورد الطائف المعتّق</h3><p>وردة الطائف مع المسك والزعفران.</p><span>$88.75</span><button class="btn notify">نبّهني</button></div>
+    <div class="box"><img src="images/upc.png" alt=""><h3>صندل الهند الكريمي</h3><p>صندل ناعم مع لمسة جوز الهند والفانيليا.</p><span>$102.25</span><button class="btn notify">نبّهني</button></div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h3 class="sub-heading">من نحن</h3>
+  <h1 class="heading">لماذا عطورنا مختلفة؟</h1>
+  <div class="row">
+    <div class="image"><img src="images/about.png" alt="من نحن"></div>
+    <div class="content">
+      <h3>من الزهرة إلى زجاجتك</h3>
+      <p>نستخلص زيوتنا من أجود الورود والعود والمسك في الطائف والهند وفرنسا، ونعبّئها بدفعات صغيرة لتصلك بأصفى رائحة وأطول ثبات.</p>
+      <div class="icons-container">
+        <div class="icons">🚚<span>توصيل سريع</span></div>
+        <div class="icons">💳<span>دفع آمن</span></div>
+        <div class="icons">🌿<span>مكونات طبيعية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="review" class="review">
+  <h3 class="sub-heading">آراء العملاء</h3>
+  <h1 class="heading">ماذا يقولون عنا</h1>
+  <div class="slider review-slider">
+    <div class="slide active"><div class="user"><img src="images/reviewa.jpg" alt=""><b>سارة العتيبي</b><span>★★★★★</span></div><p>أفضل عطر جربته، ثباته يدوم طوال اليوم وكل من حولي يسأل عنه.</p></div>
+    <div class="slide"><div class="user"><img src="images/reviewb.jpg" alt=""><b>خالد المنصور</b><span>★★★★☆</span></div><p>التوصيل سريع والتغليف فاخر، وياسمين الليل رائحته رائعة.</p></div>
+    <div class="slide"><div class="user"><img src="images/reviewc.jpg" alt=""><b>ليلى حسن</b><span>★★★★★</span></div><p>المسك الأبيض ناعم ويذكّرني بعطر جدتي.</p></div>
+    <div class="dots"></div>
+  </div>
+</section>
+
+<section id="contact" class="footer">
+  <div class="box-container">
+    <div class="box"><h3>الفروع</h3><a href="#">الرياض</a><a href="#">جدة</a><a href="#">دبي</a></div>
+    <div class="box"><h3>روابط سريعة</h3><a href="#home">الرئيسية</a><a href="#product">المنتجات</a><a href="#about">من نحن</a></div>
+    <div class="box"><h3>معلومات التواصل</h3><a href="#">+966 50 000 0000</a><a href="#">hello@asala-perfume.example</a></div>
+  </div>
+  <div class="credit">جميع الحقوق محفوظة © 2026 <span>عطور الأصالة</span></div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
